@@ -1,4 +1,6 @@
 import streamlit as st
+from openai import OpenAI
+
 st.set_page_config(page_title="Automate Biz OPs", page_icon="📝")
 st.title("📝 Automate Biz OPs — Automate your business operations")
 st.caption("Demo Mode - Learn how to structure better prompts!")
@@ -30,6 +32,12 @@ if st.button("Recommend solutions"):
             f"Key problems:\n{draft}\n\n"
             "OUTPUT FORMAT:\n- 3 concise bullets\n- 1 clarifying question"
         )
+
+        
+
+
+
+
         
         st.success("Automated solutions (Demo Mode)")
         st.code(instruction + "\n" + demo_output, language="markdown")
