@@ -5,6 +5,6 @@ __pycache__/
 # Streamlit
 .streamlit/
 
-# System Files
+# System Files 
 .DS_Store
 Thumbs.db

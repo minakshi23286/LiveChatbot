@@ -2,7 +2,7 @@ import streamlit as st
 from openai import OpenAI
 
 
-# Function to enhance the prompt
+# Function to take chatbot live
 def enhance_prompt(api_key, business, ops, time_spent, solutions):
     instruction = (
         "Recommend automated solutions existing in market : Provider, solution provided, pricing\n"
